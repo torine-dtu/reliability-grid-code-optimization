@@ -37,3 +37,4 @@ print(f"Optimal objective value: {mmm.get_original_objective():.2f} \u20ac")
 print(f"Optimal objective value (optimization): {mmm.get_objective():.2f} \u20ac")
 print(f"MIP gap: {mmm.get_mipgap():.4f}")
 print(f"Optimal reliability: {1-optimal_eps:.2f}")
+# %%
