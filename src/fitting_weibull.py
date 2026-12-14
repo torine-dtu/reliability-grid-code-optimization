@@ -107,6 +107,6 @@ if __name__ == "__main__":
     # Save as JSON-file (also available as DataFrame in fit)
     save = False
     if save:
-        with open(f'Output\{generator}_fits_testing.json', "w") as f:
+        with open(f'output\{generator}_fits_testing.json', "w") as f:
             json.dump(results, f, indent=4)
         print(f'Saved JSON-file as {generator}_fits_testing.json in Output folder')
