@@ -1,7 +1,7 @@
 [project]
 name = "reliability-optimizing"
 version = "0.1.0"
-description = "Add your description here"
+description = "Optimizing reliability"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

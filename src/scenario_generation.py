@@ -9,7 +9,7 @@ def generate_scenarios_EV(n):
     scen_dict_EV = {}
     scen_dict_EV_OOS = {}
     for i in range(t):
-        file_path = f'data\Spirii\hour{i+1}.csv'
+        file_path = f'../data/Spirii/hour{i+1}.csv'
         df = pd.read_csv(file_path, delimiter=',', decimal='.')
         df['upward'] = df['upward'].mul(0.1)
         k = i if i != 24 else 0
@@ -28,10 +28,9 @@ def generate_scenarios_EV(n):
     return scen_dict_EV, scen_dict_EV_OOS
 
 def generate_scenarios_wind(n):
-    system_platform = platform.system()
     t = 24
 
-    merged = pd.read_csv(f'data\wind_data_simulated.csv')
+    merged = pd.read_csv(f'../data/wind_data_simulated.csv')
     merged['time'] = pd.to_datetime(merged['time'])
     merged['date'] = pd.to_datetime(merged['date'])
     merged['Middelgrunden'] = merged['Middelgrunden'].mul(0.3)

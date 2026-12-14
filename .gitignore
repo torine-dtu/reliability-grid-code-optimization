@@ -20,3 +20,6 @@ venv/
 
 # folders
 data/
+Code_Distribution fitting and plots
+output/
+output/*.pdf

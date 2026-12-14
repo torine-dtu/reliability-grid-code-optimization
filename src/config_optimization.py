@@ -9,7 +9,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
 # Path for saving figures
-save_fig_path = "output\\"
+save_fig_path = "output/"
 save_fig_bool = False
 
 # Ranges
@@ -37,13 +37,13 @@ scenarios = {'g1': scen_dict_EV, 'g2': scen_dict_wind, 'g3': scen_dict_conventio
 shortfall_color = '#c1121f'
 
 # Generators
-g1 = GeneratorBase.from_json("output\EV_fits.json")
+g1 = GeneratorBase.from_json("output/EV_fits.json")
 g1.color = "#52796f"
 g1.generator_type = "EV"
 g1.set_cost_function(intercept=45, slope=-25)
 g1.scenarios = scen_dict_EV
 
-g2 = GeneratorBase.from_json("output\wind_fits.json")
+g2 = GeneratorBase.from_json("output/wind_fits.json")
 g2.color = "#cad2c5"
 g2.generator_type = "Wind"
 g2.set_cost_function(intercept=30, slope=-20)
